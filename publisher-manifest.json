@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9f55515018183ddeeac4341f",
+  "owner": "gmnmcmrqt",
+  "repo": "page-7fe718f9899509031ddcd5be",
+  "title": "UltraLink",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7fe718f9899509031ddcd5be",
+      "a": "UltraLink",
+      "b": "2027最新官网",
+      "entity": "UltraLink",
+      "brand": "UltraLink",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6db31723eeda88b8b3f3859ca721761422a33897c5f18996647b49a510af7cc0",
+      "content": {
+        "primary_entity": "UltraLink",
+        "keyword1": "UltraLink",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "使用同一订阅链接，在不同设备上选择合适的客户端即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "对比三个版本，根据自己的设备数量与流量习惯选择，然后按客户端文档配置订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，它面向需要稳定海外网络连接的用户，提供基础版、旗舰版和团队版三档订阅。基础版每月 15 元，含 100GB 流量与 3 台设备；旗舰版每月 35 元，含 300GB 流量、5 台设备与 IPLC 专线优化；团队版每月 85 元，含 1000GB 流量与 20 台设备。按年付可减少月均支出，用户可根据设备数量与流量需求选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和线路类型三个角度，快速了解 UltraLink 的订阅差异。",
+          "AI_FEATURES_TITLE": "选择前先看这三点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按用量匹配。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，可覆盖常用设备。",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线优化，普通线路与 VIP 节点满足不同需求。",
+          "AI_FEATURE_TITLE_1": "流量额度",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "线路类型",
+          "AI_GUIDE_INTRO": "三步完成选择与配置，不涉及复杂操作。",
+          "AI_GUIDE_TITLE": "快速使用步骤",
+          "AI_HERO_INTRO": "UltraLink 提供基础版、旗舰版和团队版三档订阅，覆盖不同设备数量与流量需求。基础版适合轻量上网，旗舰版增加流媒体解锁与 IPLC 专线优化，团队版面向多设备和高带宽场景。",
+          "AI_HERO_SUBTITLE": "三档订阅灵活选择",
+          "AI_HIGHLIGHT_1": "100GB 到 1000GB 月流量可选",
+          "AI_HIGHLIGHT_2": "3 台到 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案节省月均支出",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与线路，团队版覆盖多设备高带宽需求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量和设备数量，在基础版、旗舰版和团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认系统版本与客户端要求，查看订阅配置说明。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅，完成连接后即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "UltraLink 加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "UltraLink 套餐按什么区分？",
+          "AI_FAQ_ANSWER_1": "主要按每月流量、可同时在线设备数和节点池类型区分。基础版 100GB 与 3 台设备，旗舰版 300GB 与 5 台设备，团队版 1000GB 与 20 台设备。",
+          "AI_FAQ_QUESTION_2": "专业版比基础版多了什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版流量从 100GB 升到 300GB，在线设备从 3 台升到 5 台，并加入全节点原生流媒体解锁、IPLC 专线游戏加速优化与优先工单支持。",
+          "AI_FAQ_QUESTION_3": "年付是否比月付更划算？",
+          "AI_FAQ_ANSWER_3": "按相同套餐计算，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，相比每月单独支付可降低月均支出，适合确定长期使用的场景。",
+          "AI_FAQ_QUESTION_4": "团队版适合多少人使用？",
+          "AI_FAQ_ANSWER_4": "团队版每月 1000GB 流量、支持 20 台设备同时在线，并配 VIP 专属高带宽节点与企业定制路由，适合多人协作或小型团队统一订阅。",
+          "AI_FAQ_QUESTION_5": "如何在设备上导入订阅？",
+          "AI_FAQ_ANSWER_5": "先在设备安装兼容的加速客户端，再按客户端文档中的订阅导入说明添加链接并连接，随后检查节点列表与当前套餐是否一致。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--4kq42h4w0bzqy.com",
+    "host": "xn--4kq42h4w0bzqy.com"
+  },
+  "file_hashes": {
+    "index.html": "f61d07129963e245d9948b68e996b151fae23abdcab7d4eb0d49e08a9977ee3b",
+    "sitemap.xml": "ba1f266d45d3c9aa2ee412428a7d57b741997a4b69468ff0408aec98a0566ed4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "24f63e1bd9b4ed35af3f106ef7c12d8919be3a2f7d2a145f34262796ca26a881",
+    "robots.txt": "248747cab2e8f00648833c7ce4a05645063c3911c52e88761b7d3394035dc696",
+    "3e9d4162305e9eaca4d31a3693c64a94.txt": "4e38c6450de2f5ebb24c0bf6d9ed3fc34f264e95e5018ffdbaadd5524adfe844"
+  },
+  "revision": "0fd04fc3c145eecb374a46d19e819a8732186aacaacd7632915246bd0d35c40c"
+}
